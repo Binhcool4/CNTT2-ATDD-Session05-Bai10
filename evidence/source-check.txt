@@ -1,0 +1,8 @@
+﻿Source verification
+Expected title: Đặt phòng mới
+main.jsx title check: PASS (src/main.jsx line 11)
+Source files: main.jsx, BookingForm.jsx, MyBookings.jsx, Rooms.jsx, RoomSchedule.jsx, styles.css
+Server files: server/index.js, server/db.js
+Build: PASS (
+pm ci; 
+pm run build)
